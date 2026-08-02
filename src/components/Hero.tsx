@@ -102,14 +102,15 @@ export default function Hero() {
               initial={{ opacity: 0, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 1 }}
-              className="relative w-full max-w-[450px] aspect-[4/5] rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white"
+              className="relative w-full max-w-[450px] rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white flex justify-center bg-white"
             >
               <Image
-                src="/hero_lifestyle.png"
+                src="/hero.png"
                 alt="Bella Snatched Premium Luxury Shapewear"
-                fill
+                width={800}
+                height={1000}
                 priority
-                className="object-cover object-center transform hover:scale-105 transition-transform duration-700"
+                className="w-full h-auto object-cover transform hover:scale-105 transition-transform duration-700"
                 sizes="(max-width: 768px) 100vw, 450px"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent pointer-events-none" />

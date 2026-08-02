@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { Sparkles, Heart, Shield } from "lucide-react";
+import Image from "next/image";
 
 export default function About() {
   return (
@@ -10,6 +11,14 @@ export default function About() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
           {/* Left Column: Premium Title & Subtitle */}
           <div className="lg:col-span-5 space-y-6">
+            <div className="relative w-full aspect-square md:aspect-[4/3] rounded-3xl overflow-hidden mb-8 shadow-xl">
+              <Image
+                src="/about.png"
+                alt="About Bella Snatched"
+                fill
+                className="object-cover"
+              />
+            </div>
             <div className="flex items-center gap-2 text-[#D4AF37]">
               <Sparkles className="h-4 w-4" />
               <span className="text-xs font-bold uppercase tracking-widest">Our Heritage & Mission</span>

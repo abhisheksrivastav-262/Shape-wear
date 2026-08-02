@@ -8,49 +8,40 @@ import { motion } from "framer-motion";
 
 const products = [
   {
-    id: "full-body-shaper",
-    name: "Full Body Shaper",
-    description: "All-in-one waist, hip, and thigh compression bodysuit for a seamless outfit base.",
-    price: "₹2,999",
-    originalPrice: "₹4,999",
-    image: "/full_body_shaper.png",
+    id: "product-1",
+    name: "Body Shaper",
+    image: "/new.png",
     tag: "Best Seller",
   },
   {
-    id: "waist-trainer",
-    name: "Waist Trainer",
-    description: "Premium steel-boned corset designed to contour your waistline instantly.",
-    price: "₹1,999",
-    originalPrice: "₹3,499",
-    image: "/waist_trainer.png",
+    id: "product-2",
+    name: "Body Shaper",
+    image: "/new2.png",
     tag: "High Compression",
   },
   {
-    id: "tummy-shaper",
-    name: "Tummy Shaper",
-    description: "High-waisted compression shaper panty for instant stomach smoothing.",
-    price: "₹1,499",
-    originalPrice: "₹2,499",
-    image: "/tummy_shaper.png",
+    id: "product-3",
+    name: "Body Shaper",
+    image: "/new3.png",
     tag: "Daily Wear",
   },
   {
-    id: "hip-enhancer",
-    name: "Hip Enhancer",
-    description: "Comfort-fit padded shaping shorts designed to elevate hips and lift glutes.",
-    price: "₹1,799",
-    originalPrice: "₹2,999",
-    image: "/hip_enhancer.png",
+    id: "product-4",
+    name: "Body Shaper",
+    image: "/new4.png",
     tag: "Natural Lift",
   },
   {
-    id: "shaping-bodysuit",
-    name: "Shaping Bodysuit",
-    description: "Versatile everyday shaping tank bodysuit. Ideal layer under blazer or dress.",
-    price: "₹2,499",
-    originalPrice: "₹3,999",
-    image: "/shaping_bodysuit.png",
+    id: "product-5",
+    name: "Body Shaper",
+    image: "/new5.png",
     tag: "Trending",
+  },
+  {
+    id: "product-6",
+    name: "Body Shaper",
+    image: "/new6.png",
+    tag: "New Arrival",
   },
 ];
 
@@ -115,22 +106,16 @@ export default function ProductList() {
               <div className="p-6 flex flex-col flex-1 justify-between">
                 <div className="space-y-2 mb-6">
                   <h3 className="font-serif text-xl font-bold text-neutral-900">
-                    {product.name}
+                    Product Name: Body Shaper
                   </h3>
-                  <p className="text-xs text-neutral-500 leading-relaxed min-h-[36px]">
-                    {product.description}
-                  </p>
                   <div className="flex items-center gap-2 pt-2">
                     <span className="font-serif text-lg font-semibold text-neutral-900">
-                      {product.price}
-                    </span>
-                    <span className="text-xs text-neutral-400 line-through">
-                      {product.originalPrice}
-                    </span>
-                    <span className="text-[10px] font-bold text-[#25D366] uppercase">
-                      Save {Math.round(((parseInt(product.originalPrice.replace(/[^\d]/g, "")) - parseInt(product.price.replace(/[^\d]/g, ""))) / parseInt(product.originalPrice.replace(/[^\d]/g, ""))) * 100)}%
+                      Price: ₹499/-
                     </span>
                   </div>
+                  <p className="text-xs text-neutral-500 leading-relaxed min-h-[36px]">
+                    Cash on Delivery Available
+                  </p>
                 </div>
 
                 <button
