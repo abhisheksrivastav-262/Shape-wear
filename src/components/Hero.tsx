@@ -63,15 +63,6 @@ export default function Hero() {
                 <span>Shop Now</span>
                 <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
               </a>
-              <a
-                href="https://wa.me/919310345873?text=Hello%20Bella%20Snatched%2C%20I%20want%20to%20order%20premium%20shapewear.%20Please%20guide%20me."
-                target="_blank"
-                rel="noopener noreferrer"
-                className="px-8 py-4 bg-white border border-neutral-300 hover:border-black text-black text-xs font-bold uppercase tracking-widest rounded-full flex items-center justify-center gap-2 transition-all duration-300 shadow-sm"
-              >
-                <MessageSquare className="h-4 w-4 text-[#25D366] fill-[#25D366] stroke-white" />
-                <span>WhatsApp Us</span>
-              </a>
             </motion.div>
 
             {/* Micro details */}
