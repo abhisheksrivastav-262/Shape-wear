@@ -3,6 +3,7 @@
 import { motion, AnimatePresence } from "framer-motion";
 import { X, Send, ShoppingBag } from "lucide-react";
 import { useState, useEffect } from "react";
+import Image from "next/image";
 
 interface OrderModalProps {
   isOpen: boolean;
@@ -192,6 +193,21 @@ Please contact me regarding this order.`;
                   onChange={(e) => setAddress(e.target.value)}
                   className="w-full bg-white border border-neutral-300 rounded-lg py-2 px-3.5 text-sm text-neutral-900 placeholder:text-neutral-400 focus:outline-none focus:border-black focus:ring-1 focus:ring-black transition resize-none"
                 />
+              </div>
+
+              <div className="mt-6 mb-4">
+                <label className="block text-xs font-semibold text-neutral-500 uppercase tracking-wider mb-2">
+                  Size Guide
+                </label>
+                <div className="relative w-full aspect-[4/3] sm:aspect-video rounded-lg overflow-hidden border border-neutral-200">
+                  <Image 
+                    src="/s.png" 
+                    alt="Size Chart" 
+                    fill 
+                    className="object-contain bg-neutral-50" 
+                    sizes="(max-width: 640px) 100vw, 500px" 
+                  />
+                </div>
               </div>
 
               <div>

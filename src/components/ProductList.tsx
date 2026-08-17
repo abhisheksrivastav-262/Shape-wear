@@ -12,36 +12,56 @@ const products = [
     name: "Body Shaper",
     image: "/new.png",
     tag: "Best Seller",
+    price: 499,
   },
   {
     id: "product-2",
     name: "Body Shaper",
     image: "/new2.png",
     tag: "High Compression",
+    price: 499,
   },
   {
     id: "product-3",
     name: "Body Shaper",
     image: "/new3.png",
     tag: "Daily Wear",
+    price: 499,
   },
   {
     id: "product-4",
     name: "Body Shaper",
     image: "/new4.png",
     tag: "Natural Lift",
+    price: 499,
   },
   {
     id: "product-5",
     name: "Body Shaper",
     image: "/new5.png",
     tag: "Trending",
+    price: 499,
   },
   {
     id: "product-6",
     name: "Body Shaper",
     image: "/new6.png",
     tag: "New Arrival",
+    price: 499,
+  },
+  {
+    id: "product-7",
+    name: "Snatched Body Suit – Body Shaper (Beige)",
+    image: "/a.png",
+    tag: "Premium",
+    price: 999,
+  },
+  {
+    id: "product-8",
+    name: "Snatched Body Suit – Body Shaper (Black)",
+    image: "/a1.png",
+    tag: "Premium",
+    price: 999,
   },
 ];
 
@@ -106,11 +126,11 @@ export default function ProductList() {
               <div className="p-6 flex flex-col flex-1 justify-between">
                 <div className="space-y-2 mb-6">
                   <h3 className="font-serif text-xl font-bold text-neutral-900">
-                    Product Name: Body Shaper
+                    Product Name: {product.name}
                   </h3>
                   <div className="flex items-center gap-2 pt-2">
                     <span className="font-serif text-lg font-semibold text-neutral-900">
-                      Price: ₹499/-
+                      Price: ₹{product.price}/-
                     </span>
                   </div>
                   <p className="text-xs text-neutral-500 leading-relaxed min-h-[36px]">
@@ -129,6 +149,33 @@ export default function ProductList() {
             </motion.div>
           ))}
         </div>
+        {/* Size Chart Section */}
+        <motion.div 
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          className="mt-20 w-full max-w-5xl mx-auto flex flex-col items-center border-t border-neutral-100 pt-16"
+        >
+          <div className="space-y-4 text-center mb-10">
+            <span className="text-xs font-bold uppercase tracking-widest text-[#D4AF37]">Size Guide</span>
+            <h3 className="font-serif text-3xl font-light tracking-wide text-neutral-900">
+              Find Your <span className="italic font-normal text-[#D4AF37]">Perfect Fit</span>
+            </h3>
+            <p className="text-xs sm:text-sm text-neutral-500 font-light max-w-xl mx-auto">
+              Please refer to our size chart below to ensure the best fit before placing your order.
+            </p>
+          </div>
+          <div className="relative w-full aspect-[3/4] sm:aspect-square md:aspect-[16/9] lg:aspect-[2/1] rounded-2xl overflow-hidden bg-white shadow-md border border-neutral-100 p-2 sm:p-4">
+            <Image 
+              src="/s.png" 
+              alt="Size Chart Guide" 
+              fill 
+              className="object-contain" 
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 80vw, 1024px" 
+            />
+          </div>
+        </motion.div>
       </div>
 
       {/* Render Modal */}
